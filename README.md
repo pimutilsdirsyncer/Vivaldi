@@ -1,4 +1,4 @@
-# FormidableVictory
+# Vivaldi
 
 **NOTE**: new projects are encouraged to consider [GtkObservables](https://github.com/JuliaGizmos/GtkObservables.jl) instead.
 
